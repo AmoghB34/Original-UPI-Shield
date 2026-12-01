@@ -1,0 +1,23 @@
+{
+  "short_name": "UPI Shield",
+  "name": "UPI Shield - Transaction Safety & Risk Advisory",
+  "description": "Pre-payment fraud risk assessment, consent management, and transaction safety advisory.",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/placeholder.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#2679b8",
+  "display": "standalone",
+  "orientation": "any"
+}

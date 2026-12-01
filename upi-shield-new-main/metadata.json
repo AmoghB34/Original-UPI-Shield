@@ -1,0 +1,8 @@
+{
+  "name": "UPI Shield",
+  "description": "UPI payment fraud risk assessment, consent management, and safety advisory prototype.",
+  "permissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
